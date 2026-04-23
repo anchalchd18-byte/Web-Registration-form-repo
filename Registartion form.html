@@ -1,0 +1,77 @@
+<html>
+<head>
+<title>Online Registration Form</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(to right, #74ebd5, #9face6);
+margin: 0;
+padding: 0;
+}
+.form-container {
+width: 400px;
+margin: 60px auto;
+padding: 25px;
+background-color: white;
+border-radius: 10px;
+box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+h2 {
+text-align: center;
+color: #333;
+margin-bottom: 20px;
+}
+label {
+font-size: 16px;
+font-weight: bold;
+}
+input, select, textarea {
+width: 100%;
+padding: 10px;
+margin-top: 5px;
+margin-bottom: 15px;
+border: 1px solid #ccc;
+border-radius: 5px;
+box-sizing: border-box;
+}
+button {
+width: 100%;
+padding: 12px;
+background-color: #4CAF50;
+color: white;
+border: none;
+font-size: 16px;
+border-radius: 5px;
+cursor: pointer;
+}
+button:hover {
+background-color: #45a049;
+}
+</style>
+</head>
+<body>
+<div class="form-container">
+<h2>Online Registration Form</h2>
+<form>
+<label>Full Name</label>
+<input type="text" placeholder="Enter your full name" required>
+<label>Email</label>
+<input type="email" placeholder="Enter your email" required>
+<label>Password</label>
+<input type="password" placeholder="Enter password" required>
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter your phone number">
+<label>Course</label>
+<select>
+<option>BCA</option>
+<option>B.Tech</option>
+<option>MCA</option>
+<option>BBA</option>
+</select>
+<label>Address</label>
+<textarea rows="4" placeholder="Enter your address"></textarea>
+<button type="submit">Register</button>
+</form>
+</div>
+</body>
+</html>
